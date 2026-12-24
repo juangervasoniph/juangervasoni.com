@@ -399,6 +399,19 @@ footer{background:var(--ink);padding:2rem 0}
 
 <!-- CASE STUDY -->
 <section id="casestudy">
+  <style>
+    .case-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:5rem}
+    .case-card{display:flex;flex-direction:column;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:2.25rem}
+    .case-card-tag{font-family:var(--fd);font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:1rem}
+    .case-card h3{font-family:var(--fd);font-size:1.6rem;font-weight:900;line-height:1.05;letter-spacing:-.02em;text-transform:uppercase;color:#fff;margin-bottom:1.25rem}
+    .case-card h3 .accent{color:var(--accent)}
+    .case-card p{font-size:.95rem;color:rgba(255,255,255,.75);line-height:1.8;margin-bottom:1rem}
+    .case-card-stats{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:auto;padding-top:1.75rem;border-top:1px solid rgba(255,255,255,.1)}
+    .case-card .case-stat-label{color:rgba(255,255,255,.6);line-height:1.5}
+    .case-card .case-card-note{font-size:.75rem;color:rgba(255,255,255,.55);line-height:1.6;margin:1.5rem 0 0}
+    @media(max-width:960px){.case-grid{grid-template-columns:1fr;margin-top:3.5rem}}
+    @media(max-width:640px){.case-card{padding:1.75rem 1.5rem}}
+  </style>
   <div class="container">
     <div class="case-inner">
       <span class="pill-tag">What this looks like in practice</span>
@@ -410,6 +423,36 @@ footer{background:var(--ink);padding:2rem 0}
         <div class="case-stat"><div class="case-stat-num">#1</div><div class="case-stat-label">Google AI Overview</div></div>
         <div class="case-stat"><div class="case-stat-num">15K+</div><div class="case-stat-label">Outreach contacts built</div></div>
       </div>
+    </div>
+
+    <div class="case-grid">
+      <article class="case-card">
+        <div class="case-card-tag">Meta Ads · Aesthetic medicine clinic, Argentina</div>
+        <h3>Same ad spend, <span class="accent">35% more conversations.</span></h3>
+        <p>The clinic was already advertising, but between April and June the cost of each conversation climbed 67%. I took over the account and built new campaigns by area and treatment, with new messaging and visuals made alongside a creative director.</p>
+        <p>In the first two months, on nearly the same budget, 1,128 conversations came in, up from 833 in the period before. A single ad drove 32% of all conversations during my time on the account with 16% of the spend.</p>
+        <div class="case-card-stats">
+          <div><div class="case-stat-num">-26%</div><div class="case-stat-label">Cost per conversation, first 2 months</div></div>
+          <div><div class="case-stat-num">+35%</div><div class="case-stat-label">Conversations, first 2 months</div></div>
+          <div><div class="case-stat-num">2,300+</div><div class="case-stat-label">Conversations in 4 months</div></div>
+          <div><div class="case-stat-num">127K</div><div class="case-stat-label">People reached in 4 months</div></div>
+        </div>
+        <p class="case-card-note">Meta Ads data. First 2 months: Jul 29 to Sep 30, 2026, compared with Jun 1 to Jul 28. A conversation is a chat started from an ad.</p>
+      </article>
+
+      <article class="case-card">
+        <div class="case-card-tag">Website and SEO · Architecture studio, Argentina</div>
+        <h3>From a site with no contact form to <span class="accent">63 pages ready to take inquiries.</span></h3>
+        <p>The studio had a site with very little copy and a contact page with no form and no WhatsApp link. I built the new one end to end: structure, design, WordPress development, copy, SEO, and tracking.</p>
+        <p>The service and landing pages came from researching what people in their city actually search for. Every project has its own page, and WhatsApp is one tap away across the whole site. The first form inquiry arrived six days after launch, with no ad spend.</p>
+        <div class="case-card-stats">
+          <div><div class="case-stat-num">63</div><div class="case-stat-label">Pages published</div></div>
+          <div><div class="case-stat-num">37</div><div class="case-stat-label">Projects with their own page</div></div>
+          <div><div class="case-stat-num">13</div><div class="case-stat-label">Service and landing pages</div></div>
+          <div><div class="case-stat-num">6 days</div><div class="case-stat-label">To the first inquiry</div></div>
+        </div>
+        <p class="case-card-note">Site launched December 10, 2026.</p>
+      </article>
     </div>
   </div>
 </section>

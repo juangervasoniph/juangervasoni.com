@@ -396,6 +396,19 @@ footer{background:var(--ink);padding:2rem 0}
 
 <!-- CASE STUDY -->
 <section id="casestudy">
+  <style>
+    .case-grid{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:5rem}
+    .case-card{display:flex;flex-direction:column;background:rgba(255,255,255,.05);border:1px solid rgba(255,255,255,.1);border-radius:16px;padding:2.25rem}
+    .case-card-tag{font-family:var(--fd);font-size:.7rem;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:rgba(255,255,255,.6);margin-bottom:1rem}
+    .case-card h3{font-family:var(--fd);font-size:1.6rem;font-weight:900;line-height:1.05;letter-spacing:-.02em;text-transform:uppercase;color:#fff;margin-bottom:1.25rem}
+    .case-card h3 .accent{color:var(--accent)}
+    .case-card p{font-size:.95rem;color:rgba(255,255,255,.75);line-height:1.8;margin-bottom:1rem}
+    .case-card-stats{display:grid;grid-template-columns:1fr 1fr;gap:1.5rem;margin-top:auto;padding-top:1.75rem;border-top:1px solid rgba(255,255,255,.1)}
+    .case-card .case-stat-label{color:rgba(255,255,255,.6);line-height:1.5}
+    .case-card .case-card-note{font-size:.75rem;color:rgba(255,255,255,.55);line-height:1.6;margin:1.5rem 0 0}
+    @media(max-width:960px){.case-grid{grid-template-columns:1fr;margin-top:3.5rem}}
+    @media(max-width:640px){.case-card{padding:1.75rem 1.5rem}}
+  </style>
   <div class="container">
     <div class="case-inner">
       <span class="pill-tag">Cómo se ve esto en la práctica</span>
@@ -407,6 +420,36 @@ footer{background:var(--ink);padding:2rem 0}
         <div class="case-stat"><div class="case-stat-num">#1</div><div class="case-stat-label">Google AI Overview</div></div>
         <div class="case-stat"><div class="case-stat-num">15K+</div><div class="case-stat-label">Contactos de outreach generados</div></div>
       </div>
+    </div>
+
+    <div class="case-grid">
+      <article class="case-card">
+        <div class="case-card-tag">Meta Ads · Clínica de medicina estética, Argentina</div>
+        <h3>La misma inversión, <span class="accent">35% más conversaciones.</span></h3>
+        <p>La clínica ya hacía publicidad, pero entre abril y junio cada conversación pasó a costarle un 67% más. Tomé la cuenta y armé campañas nuevas por zona y tratamiento, con otros mensajes y piezas hechas junto a un director creativo.</p>
+        <p>En los primeros dos meses, con casi la misma plata, entraron 1.128 conversaciones contra 833 del período anterior. Un solo anuncio trajo el 32% de las conversaciones de toda la gestión con el 16% de la inversión.</p>
+        <div class="case-card-stats">
+          <div><div class="case-stat-num">-26%</div><div class="case-stat-label">Costo por conversación, primeros 2 meses</div></div>
+          <div><div class="case-stat-num">+35%</div><div class="case-stat-label">Conversaciones, primeros 2 meses</div></div>
+          <div><div class="case-stat-num">2.300+</div><div class="case-stat-label">Conversaciones en 4 meses</div></div>
+          <div><div class="case-stat-num">127K</div><div class="case-stat-label">Personas alcanzadas en 4 meses</div></div>
+        </div>
+        <p class="case-card-note">Datos de Meta Ads. Primeros 2 meses: 29/7 al 30/9 de 2026, comparado con 1/6 al 28/7. Una conversación es un chat iniciado desde un anuncio.</p>
+      </article>
+
+      <article class="case-card">
+        <div class="case-card-tag">Web y SEO · Estudio de arquitectura, Santa Fe</div>
+        <h3>De una web sin formulario a <span class="accent">63 páginas listas para recibir consultas.</span></h3>
+        <p>El estudio tenía un sitio con poco texto y una página de contacto sin formulario ni link a WhatsApp. Hice el sitio nuevo de punta a punta: estructura, diseño, desarrollo en WordPress, textos, SEO y medición.</p>
+        <p>Las páginas de servicios y las landings salieron de investigar qué busca la gente en Santa Fe. Cada obra tiene su propia página, y hay WhatsApp directo en todo el sitio. La primera consulta por formulario llegó seis días después del lanzamiento, sin invertir en publicidad.</p>
+        <div class="case-card-stats">
+          <div><div class="case-stat-num">63</div><div class="case-stat-label">Páginas publicadas</div></div>
+          <div><div class="case-stat-num">37</div><div class="case-stat-label">Obras con página propia</div></div>
+          <div><div class="case-stat-num">13</div><div class="case-stat-label">Páginas de servicios y landings</div></div>
+          <div><div class="case-stat-num">6 días</div><div class="case-stat-label">Hasta la primera consulta</div></div>
+        </div>
+        <p class="case-card-note">Sitio lanzado el 10 de diciembre de 2026.</p>
+      </article>
     </div>
   </div>
 </section>
